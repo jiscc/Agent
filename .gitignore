@@ -1,0 +1,18 @@
+# IDE
+.idea/
+*.iml
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Logs
+logs/
+*.log
+
+# Maven build
+target/
+dependency-reduced-pom.xml
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl *)",
+      "Bash(python3 -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(f['name']\\) for f in data]\")",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); [print\\(f['name']\\) for f in data]\")",
+      "Bash(mvn compile *)",
+      "Bash(mvn package *)",
+      "Bash(java -jar target/local-llm-serving-1.0.0.jar --info)",
+      "Bash(java -jar target/local-llm-serving-1.0.0.jar --compat)",
+      "Bash(mvn clean *)",
+      "Bash(timeout 10 java -jar target/local-llm-serving-1.0.0.jar --backend ollama、)"
+    ]
+  }
+}
